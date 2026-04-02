@@ -1,8 +1,7 @@
-version: "3.9"
-
 services:
   db:
     image: postgres
+    platform: linux/arm64
     volumes:
       - pgdata:/var/lib/postgresql
     environment:
